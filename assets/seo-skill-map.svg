@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290">
+<defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#315c9d"/><stop offset="1" stop-color="#1c9277"/></linearGradient></defs>
+<rect x="6" y="6" width="708" height="278" rx="28" fill="#0d234d" stroke="#7097ce" stroke-width="2"/>
+<path d="M94 144H626" fill="none" stroke="#8beac4" stroke-width="6" stroke-linecap="round" stroke-dasharray="8 14"/>
+<g fill="url(#card)" stroke="#a3d3e7" stroke-width="2">
+<rect x="36" y="78" width="145" height="136" rx="20"/><rect x="202" y="78" width="145" height="136" rx="20"/><rect x="368" y="78" width="145" height="136" rx="20"/><rect x="534" y="78" width="150" height="136" rx="20"/>
+</g>
+<g fill="none" stroke="#f9fbff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="126" r="22"/><path d="m116 143 22 20"/>
+<path d="M240 111h69v60h-69zM252 129h45M252 142h37M252 155h32"/>
+<path d="m400 139 17-17a19 19 0 0 1 27 27l-17 17M468 137l-17 17a19 19 0 0 1-27-27l17-17"/>
+<path d="M570 169v-44M570 169h81M580 156l19-23 19 10 31-35M635 108h14v14"/>
+</g><g fill="#eafff6" font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><text x="109" y="198">Intent</text><text x="274" y="198">Content</text><text x="440" y="198">Links</text><text x="609" y="198">Measure</text></g>
+<path d="M46 243h628" stroke="#4d7cbe" stroke-width="2"/><circle cx="52" cy="42" r="6" fill="#85efc4"/><circle cx="75" cy="42" r="6" fill="#9fc4ff"/><circle cx="98" cy="42" r="6" fill="#c6ddff"/>
+</svg>

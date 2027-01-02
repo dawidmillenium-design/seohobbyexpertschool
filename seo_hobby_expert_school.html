@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1d43">
-  <title>SEO HOBBY EXPERT School</title>
+  <title>SEO HOBBY EXPERT School | 14 Practical SEO Lessons</title>
   <style>
     :root {
       --ink: #0d1d43;
@@ -109,34 +109,117 @@
 
     @media (max-width: 900px) { .nav-links { display: none; }.hero { grid-template-columns: 1fr; padding-top: 62px; }.hero-visual { max-width: 640px; margin: 0 auto; width: 92%; }.quick-grid { grid-template-columns: repeat(2,1fr); }.learning-layout { grid-template-columns: 1fr; }.filter-card { position: static; display: flex; gap: 4px; overflow-x: auto; padding: 8px; }.filter-card h3 { display:none; }.filter-card button { white-space: nowrap; width: auto; }.plan { grid-template-columns: 1fr; }.faq { grid-template-columns: 1fr; } }
     @media (max-width: 580px) { .shell { padding: 0 18px; }.nav { height: 73px; gap: 10px; }.brand { font-size: 17px; }.nav-cta { padding: 11px 12px; font-size: 13px; }.mode { width: 39px; height: 39px; }.hero { gap: 28px; }.hero p { font-size: 18px; }.progress-panel { right: -11px; bottom: -45px; }.section { padding: 62px 0; }.section-head { display:block; }.section-head > p { margin-top: 15px; }.quick-grid, .module-grid { grid-template-columns: 1fr; }.toolbar { flex-wrap: wrap; }.count { width: 100%; }.enrol-card { display: block; padding: 28px; }.enrol-button { width: 100%; margin-top: 22px; }.foot { flex-direction: column; } }
+
+    /* Accessible progressive enhancement and curriculum. */
+    [hidden] { display: none !important; }
+    .skip { position: absolute; left: 12px; top: -100px; background: var(--ink); color: var(--paper); z-index: 50; padding: 12px; font-weight: 800; }
+    .skip:focus { top: 12px; }
+    :focus-visible { outline: 3px solid #1a56b8; outline-offset: 4px; }
+    .dark :focus-visible { outline-color: #9be9ff; }
+    main section[id], #home, #lesson-1 { scroll-margin-top: 110px; }
+    body { overflow-x: clip; }
+    h1 em { color: #087548; }
+    .hero::before { inset-inline: 0; }
+    .hero-visual { background: var(--paper); }
+    .lesson-screen { background: #183568; min-height: 390px; }
+    .lesson-screen::after { display:none; }
+    .visual-heading { margin: 12px 0 8px; }
+    .hero .visual-copy { color: #f0f6ff; font-size: 16px; margin-bottom: 8px; text-shadow: none; transform: none; max-width:none; }
+    .hero-art { display:block; width:100%; height:auto; max-height:190px; object-fit:contain; }
+    .progress-panel { right: 0; bottom: -30px; }
+    .meter b { width: 0; }
+    .nav-cta:hover, .primary:hover { background:#087548; color:white; }
+    .source-link { background:#1a56b8; }
+    .source-card { color:#214f9b; text-decoration:underline; text-underline-offset:3px; font-size:14px; font-weight:750; }
+    .module-takeaways { margin: 12px 0 15px; color:var(--muted); }
+    .module-takeaways summary { color:var(--ink); cursor:pointer; font-weight:700; }
+    .module-takeaways ul { padding-inline-start:22px; }
+    .module-actions { align-items:center; flex-wrap:wrap; }
+    .complete.done { background:#1559bc; }
+    .filter-card button.active, .filter-card button:hover { color:#124f9a; }
+    .interactive-only { display:none; }
+    .enhanced .interactive-only { display:revert; }
+    .enhanced .filter-card { display:block; }
+    .enhanced .toolbar { display:flex; }
+    .enhanced .mode { display:inline-grid; place-items:center; }
+    .learning-layout { grid-template-columns:1fr; }
+    .enhanced .learning-layout { grid-template-columns:270px 1fr; }
+    .editorial-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .editorial-grid article { padding:24px; border:1px solid var(--line); border-radius:20px; background:var(--paper); }
+    .editorial-grid h3 { margin:0 0 10px; }
+    .editorial-grid p { color:var(--muted); }
+    .editorial-grid a { color:#214f9b; text-decoration:underline; text-underline-offset:3px; }
+    .editorial-grid li+li { margin-top:10px; }
+    .enrol-card { background:linear-gradient(120deg,#102552,#16468e); }
+    .dark h1 em { color:#73efb5; }
+    .dark .eyebrow { color:#99c9ff; }
+    .dark .hero p, .dark .nav-links, .dark .signal, .dark .social-proof, .dark .module-kicker, .dark .filter-card button { color:#c6d5ed; }
+    .dark .filter-card button.active, .dark .filter-card button:hover { color:#104680; }
+    .dark .source-card, .dark .editorial-grid a, .dark .foot a, .dark .outline { color:#abd0ff; }
+    .dark dialog { color:var(--ink); }
+    .dark .dialog-kicker { color:#a7caff; }
+    .dark .mode { color:var(--ink); }
+    .dark .hero .visual-copy { color:#f0f6ff; }
+    .nav a, .mode, .module-actions button, .filter-card button { min-height:44px; }
+    @media(max-width:900px) {
+      .nav { height:auto; min-height:88px; padding-block:12px; flex-wrap:wrap; }
+      .nav-links { display:flex; order:4; width:100%; margin:0; gap:18px; flex-wrap:wrap; }
+      .nav-links a { min-height:30px; }
+      .enhanced .learning-layout { grid-template-columns:1fr; }
+      .enhanced .filter-card { display:flex; flex-wrap:wrap; }
+      .enhanced .filter-card h3 { display:block; width:100%; }
+      .hero { padding-bottom:100px; }
+      main section[id], #home { scroll-margin-top: 180px; }
+    }
+    @media(max-width:580px) {
+      .editorial-grid { grid-template-columns:1fr; }
+      .hero-visual { width:100%; padding:12px; }
+      .lesson-screen { min-height:320px; padding:18px; }
+      .progress-panel { position:relative; width:100%; right:auto; bottom:auto; margin-top:12px; }
+      .brand { flex:1; }
+      .nav-links { gap:12px; font-size:14px; }
+      .search { min-width:0; width:100%; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; animation:none !important; } }
+
   </style>
 <link rel="canonical" href="https://dawidmillenium-design.github.io/seohobbyexpertschool/">
+<meta name="description" content="Learn SEO through 14 self-paced lessons on search intent, technical foundations, helpful AI-assisted content, ethical linking and local and international visibility.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO HOBBY EXPERT School | 14 Practical SEO Lessons">
+<meta property="og:description" content="Learn SEO through 14 self-paced lessons on search intent, technical foundations, helpful AI-assisted content, ethical linking and local and international visibility.">
+<meta property="og:url" content="https://dawidmillenium-design.github.io/seohobbyexpertschool/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SEO HOBBY EXPERT School | 14 Practical SEO Lessons">
+<meta name="twitter:description" content="Learn SEO through 14 self-paced lessons on search intent, technical foundations, helpful AI-assisted content, ethical linking and local and international visibility.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "SEO HOBBY EXPERT School | 14 Practical SEO Lessons", "description": "Learn SEO through 14 self-paced lessons on search intent, technical foundations, helpful AI-assisted content, ethical linking and local and international visibility.", "url": "https://dawidmillenium-design.github.io/seohobbyexpertschool/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "SEO HOBBY EXPERT School"}}</script>
 </head>
 <body>
+  <a class="skip" href="#home">Skip to main content</a>
   <header class="topbar">
     <nav class="shell nav" aria-label="Primary navigation">
       <a class="brand" href="#home" aria-label="SEO HOBBY EXPERT School home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>SEO HOBBY EXPERT</a>
       <div class="nav-links">
-        <a href="#learn">Learn</a><a href="#roadmap">Roadmap</a><a href="#method">Method</a><a href="#faq">FAQ</a>
+        <a href="#learn">Learn</a><a href="#roadmap">Roadmap</a><a href="#method">Method</a><a href="#editorial">Resources</a><a href="#faq">FAQ</a>
       </div>
-      <button class="mode" id="mode" title="Toggle colour theme" aria-label="Toggle colour theme">☼</button>
+      <button class="mode interactive-only" id="mode" aria-pressed="false" title="Toggle colour theme" aria-label="Toggle colour theme">☼</button>
       <a class="nav-cta" href="https://seohobby.myteachify.com/" target="_blank" rel="noopener">Start learning <span aria-hidden="true">→</span></a>
     </nav>
   </header>
 
-  <main id="home">
+  <main id="home" tabindex="-1">
     <section class="shell hero" aria-labelledby="hero-title">
       <div>
         <div class="eyebrow">A practical school for people-first SEO</div>
-        <h1 id="hero-title">Build search skills that <em>last.</em></h1>
+        <h1 id="hero-title">Learn SEO: build search skills that <em>last.</em></h1>
         <p>Turn SEO HOBBY EXPERT’s blog library into a clear, calm learning path for content, technical foundations, links, local visibility, and AI-assisted work.</p>
         <div class="button-row"><a class="primary" href="#learn">Explore the curriculum <span aria-hidden="true">→</span></a><a class="secondary" href="#roadmap">See your roadmap</a></div>
         <div class="signal"><span class="check">✓</span>Learn responsibly. No ranking guarantees. No spam shortcuts.</div>
-        <div class="social-proof"><div class="avatars" aria-hidden="true"><span>✦</span><span>⌁</span><span>◉</span><span>◒</span></div><div><div class="stars">★★★★★</div><small>Built from the SEO HOBBY EXPERT learning library</small></div></div>
+        <div class="social-proof"><div class="avatars" aria-hidden="true"><span>✦</span><span>⌁</span><span>◉</span><span>◒</span></div><div><div><strong>14 core lessons</strong></div><small>Built from the SEO HOBBY EXPERT learning library</small></div></div>
       </div>
       <div class="hero-visual" aria-label="Preview of the learning dashboard">
-        <div class="lesson-screen"><span class="live">START HERE</span><div class="visual-heading">Your SEO skill map</div><p class="visual-copy">A guided path from intent and content to ethical links and international growth.</p></div>
-        <div class="progress-panel"><strong>Learning progress</strong><p><span id="heroDone">0</span> of 14 core lessons completed</p><div class="meter"><b id="heroMeter"></b></div></div>
+        <div class="lesson-screen"><span class="live">START HERE</span><div class="visual-heading">Your SEO skill map</div><p class="visual-copy">A guided path from intent and content to ethical links and international growth.</p><img class="hero-art" src="assets/seo-skill-map.svg" width="720" height="290" alt="" fetchpriority="high"></div>
+        <div class="progress-panel"><strong>Learning progress</strong><p><span id="heroDone">0</span> of 14 core lessons completed</p><div class="meter" id="progressMeter" role="progressbar" aria-label="Completed lessons" aria-valuemin="0" aria-valuemax="14" aria-valuenow="0"><b id="heroMeter"></b></div></div>
       </div>
     </section>
 
@@ -153,15 +236,42 @@
     <section class="section" id="learn">
       <div class="shell"><div class="section-head"><div><div class="eyebrow">The course library</div><h2>Choose a lesson. Build momentum.</h2></div><p>Lessons are original course summaries linked to the relevant source post—not copied articles or promises of rankings.</p></div>
       <div class="learning-layout">
-        <aside class="filter-card" aria-label="Filter modules"><h3>Filter modules</h3><button class="active" data-filter="all">All modules</button><button data-filter="foundation">Foundations</button><button data-filter="content">Content + AI</button><button data-filter="links">Links + authority</button><button data-filter="growth">Local + global</button><button data-filter="trust">Trust + safety</button></aside>
-        <div><div class="toolbar"><input class="search" id="search" type="search" placeholder="Search lessons, e.g. local, AI, links" aria-label="Search lessons"><span class="count" id="count"></span></div><div class="module-grid" id="modules"></div></div>
+        <aside class="filter-card interactive-only" aria-label="Filter modules"><h3>Filter modules</h3><button class="active" data-filter="all" aria-pressed="true">All modules</button><button data-filter="foundation" aria-pressed="false">Foundations</button><button data-filter="content" aria-pressed="false">Content + AI</button><button data-filter="links" aria-pressed="false">Links + authority</button><button data-filter="growth" aria-pressed="false">Local + global</button><button data-filter="trust" aria-pressed="false">Trust + safety</button></aside>
+        <div><div class="toolbar interactive-only"><input class="search" id="search" type="search" placeholder="Search lessons, e.g. local, AI, links" aria-label="Search lessons"><span class="count" id="count" role="status" aria-live="polite"></span></div><noscript><p>The curriculum and source articles are available below. Enable JavaScript to filter lessons or track progress.</p></noscript><div class="module-grid" id="modules">
+<article class="module-card" id="lesson-1" data-lesson="1"><div class="module-top"><div class="module-kicker"><span>Foundations</span><span class="pill">12 min</span></div><h3>Master SEO from home</h3></div><div class="module-body"><p>Start with what a searcher needs, then use a simple repeatable learning routine.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Define a page purpose before writing</li><li>Use words readers actually use</li><li>Keep a weekly learning and review habit</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/master-seo-from-home-with-seo-hobby.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="1" aria-label="View lesson: Master SEO from home">View lesson</button><button class="complete interactive-only" data-done="1" aria-label="Mark complete: Master SEO from home" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-2" data-lesson="2"><div class="module-top"><div class="module-kicker"><span>Foundations</span><span class="pill">10 min</span></div><h3>How search works</h3></div><div class="module-body"><p>Build a plain-English model of crawling, indexing, and serving relevant results.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Make important pages discoverable</li><li>Use descriptive titles and headings</li><li>Treat indexing as a process, not a promise</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/secrets-of-googleverse-revealed-how-seo.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="2" aria-label="View lesson: How search works">View lesson</button><button class="complete interactive-only" data-done="2" aria-label="Mark complete: How search works" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-3" data-lesson="3"><div class="module-top"><div class="module-kicker"><span>Foundations</span><span class="pill">9 min</span></div><h3>Focus before optimisation</h3></div><div class="module-body"><p>Choose a clear audience, topic, and next action so your page does not try to serve everyone.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Name the search intent</li><li>Remove competing messages</li><li>Measure one outcome at a time</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2024/02/mastering-seo-focus-strategies-for.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="3" aria-label="View lesson: Focus before optimisation">View lesson</button><button class="complete interactive-only" data-done="3" aria-label="Mark complete: Focus before optimisation" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-4" data-lesson="4"><div class="module-top"><div class="module-kicker"><span>Content + AI</span><span class="pill">14 min</span></div><h3>Helpful content with AI</h3></div><div class="module-body"><p>Use AI for outlines and iteration while keeping human review, accuracy, and a clear point of view.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Use AI as a drafting assistant</li><li>Check every factual claim</li><li>Add experience and useful specifics</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/understanding-seo-and-ai-content.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="4" aria-label="View lesson: Helpful content with AI">View lesson</button><button class="complete interactive-only" data-done="4" aria-label="Mark complete: Helpful content with AI" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-5" data-lesson="5"><div class="module-top"><div class="module-kicker"><span>Content + AI</span><span class="pill">11 min</span></div><h3>Content systems that stay useful</h3></div><div class="module-body"><p>Plan a content workflow that helps readers instead of publishing pages only to target keywords.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Map pages to reader questions</li><li>Refresh rather than duplicate</li><li>Write clear calls to action</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/05/leverage-power-of-ai-for-content.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="5" aria-label="View lesson: Content systems that stay useful">View lesson</button><button class="complete interactive-only" data-done="5" aria-label="Mark complete: Content systems that stay useful" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-6" data-lesson="6"><div class="module-top"><div class="module-kicker"><span>Content + AI</span><span class="pill">8 min</span></div><h3>SEO communication</h3></div><div class="module-body"><p>Explain SEO choices clearly to clients, teammates, and readers without hype.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Use plain language</li><li>Separate evidence from opinions</li><li>Set realistic expectations</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2024/02/mastering-seo-communication-beyond.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="6" aria-label="View lesson: SEO communication">View lesson</button><button class="complete interactive-only" data-done="6" aria-label="Mark complete: SEO communication" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-7" data-lesson="7"><div class="module-top"><div class="module-kicker"><span>Links + authority</span><span class="pill">15 min</span></div><h3>Link building with purpose</h3></div><div class="module-body"><p>Learn how helpful internal and external links create context for people and search engines.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Link where it helps the reader</li><li>Use meaningful anchor text</li><li>Avoid automated or paid link schemes</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/link-building-powerful-seo-strategy.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="7" aria-label="View lesson: Link building with purpose">View lesson</button><button class="complete interactive-only" data-done="7" aria-label="Mark complete: Link building with purpose" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-8" data-lesson="8"><div class="module-top"><div class="module-kicker"><span>Links + authority</span><span class="pill">11 min</span></div><h3>Contextual links</h3></div><div class="module-body"><p>Place links inside relevant explanations, rather than adding lists of unrelated URLs.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Link to the next useful step</li><li>Keep link destinations relevant</li><li>Audit outdated internal links</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/contextual-link-building-unlocking-more.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="8" aria-label="View lesson: Contextual links">View lesson</button><button class="complete interactive-only" data-done="8" aria-label="Mark complete: Contextual links" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-9" data-lesson="9"><div class="module-top"><div class="module-kicker"><span>Links + authority</span><span class="pill">9 min</span></div><h3>Avoid SEO scams and link spam</h3></div><div class="module-body"><p>Recognise claims that sell rankings, large batches of links, or secret shortcuts.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Ask what work is actually delivered</li><li>Avoid link schemes</li><li>Keep control of your accounts and data</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/beware-protect-yourself-from-seo-scams.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="9" aria-label="View lesson: Avoid SEO scams and link spam">View lesson</button><button class="complete interactive-only" data-done="9" aria-label="Mark complete: Avoid SEO scams and link spam" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-10" data-lesson="10"><div class="module-top"><div class="module-kicker"><span>Local + global</span><span class="pill">13 min</span></div><h3>Local SEO that helps nearby people</h3></div><div class="module-body"><p>Make essential business information clear, current, and easy to act on.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Keep business facts consistent</li><li>Answer local customer questions</li><li>Create useful location information</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/get-your-business-seo-ranked-with-local.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="10" aria-label="View lesson: Local SEO that helps nearby people">View lesson</button><button class="complete interactive-only" data-done="10" aria-label="Mark complete: Local SEO that helps nearby people" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-11" data-lesson="11"><div class="module-top"><div class="module-kicker"><span>Local + global</span><span class="pill">13 min</span></div><h3>International SEO basics</h3></div><div class="module-body"><p>Plan for language and regional audiences with clear page structure and choices.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Use separate, stable locale URLs</li><li>Let visitors choose a version</li><li>Avoid automatic assumptions about location</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/revealing-advantages-of-international.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="11" aria-label="View lesson: International SEO basics">View lesson</button><button class="complete interactive-only" data-done="11" aria-label="Mark complete: International SEO basics" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-12" data-lesson="12"><div class="module-top"><div class="module-kicker"><span>Local + global</span><span class="pill">10 min</span></div><h3>Search results and business goals</h3></div><div class="module-body"><p>Connect search visibility to real customer outcomes rather than vanity metrics.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Choose useful conversion actions</li><li>Review intent behind queries</li><li>Report on outcomes, not promises</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/01/boost-your-seo-with-serp-business.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="12" aria-label="View lesson: Search results and business goals">View lesson</button><button class="complete interactive-only" data-done="12" aria-label="Mark complete: Search results and business goals" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-13" data-lesson="13"><div class="module-top"><div class="module-kicker"><span>Trust + safety</span><span class="pill">9 min</span></div><h3>Choose an SEO agency well</h3></div><div class="module-body"><p>Use questions and transparent expectations when considering outside SEO support.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Ask for scope and reporting</li><li>Reject ranking guarantees</li><li>Retain ownership of key accounts</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2024/03/choosing-right-seo-agency-key-questions.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="13" aria-label="View lesson: Choose an SEO agency well">View lesson</button><button class="complete interactive-only" data-done="13" aria-label="Mark complete: Choose an SEO agency well" aria-pressed="false">Mark complete</button></div></div></article>
+<article class="module-card" id="lesson-14" data-lesson="14"><div class="module-top"><div class="module-kicker"><span>Trust + safety</span><span class="pill">12 min</span></div><h3>Build an SEO team</h3></div><div class="module-body"><p>Clarify roles across content, technical work, measurement, and stakeholder communication.</p><details class="module-takeaways"><summary>Lesson takeaways</summary><ul><li>Assign accountable owners</li><li>Create a simple review cadence</li><li>Document decisions and learnings</li></ul></details><div class="module-actions"><a class="source-card" href="https://letstalkseoexpert.blogspot.com/2023/05/the-guide-to-building-seo-team-for.html" target="_blank" rel="noopener">Read source article</a><button class="outline interactive-only" data-open="14" aria-label="View lesson: Build an SEO team">View lesson</button><button class="complete interactive-only" data-done="14" aria-label="Mark complete: Build an SEO team" aria-pressed="false">Mark complete</button></div></div></article>
+</div><p id="no-results" hidden>No lessons match that search yet.</p></div>
       </div></div>
     </section>
 
     <section class="section alt" id="method"><div class="shell"><div class="plan"><div><div class="eyebrow" style="color:#93e8c4">A responsible method</div><h2>Build visibility by being useful—not by trying to trick search.</h2><p>Use AI to support original work, link naturally where it helps users, make site structure crawlable, and measure before changing direction.</p></div><div class="plan-list"><div><span>✓</span>People-first content</div><div><span>✓</span>Clear site structure</div><div><span>✓</span>Relevant, earned links</div><div><span>✓</span>Ongoing measurement</div></div></div></div>
     </section>
 
-    <section class="section" id="faq"><div class="shell"><div class="section-head"><div><div class="eyebrow">School notes</div><h2>Good SEO starts with good questions.</h2></div></div><div class="faq"><article><h3>Will this guarantee rankings?</h3><p>No. Search results depend on many factors. The school focuses on durable practices, not guarantees or paid ranking promises.</p></article><article><h3>Can I use AI for content?</h3><p>Yes—as a tool. Review facts, add original value, and make sure the result genuinely serves the reader.</p></article><article><h3>What is the source?</h3><p>The course catalog is curated from the supplied sitemap, with current principles linked in the resources below.</p></article></div></div>
+    <section class="section" id="faq"><div class="shell"><div class="section-head"><div><div class="eyebrow">School notes</div><h2>Good SEO starts with good questions.</h2></div></div><div class="faq"><article><h3>Will this guarantee rankings?</h3><p>No. Search results depend on many factors. The school focuses on durable practices, not guarantees or paid ranking promises.</p></article><article><h3>Can I use AI for content?</h3><p>Yes—as a tool. Review facts, add original value, and make sure the result genuinely serves the reader.</p></article><article><h3>What is the source?</h3><p>The course catalog draws on the SEO HOBBY EXPERT blog library. Each lesson links directly to its source article; current search principles are linked in the resources below.</p></article></div></div>
+    </section>
+
+    <section class="section alt" id="editorial">
+      <div class="shell">
+        <div class="section-head"><div><div class="eyebrow">Evidence and practice</div><h2>Resources, editorial approach and practical exercises</h2></div><p>Use the curriculum to learn the process, and verify changing search guidance against its original source.</p></div>
+        <div class="editorial-grid">
+          <article><h3>How these lessons are prepared</h3><p>SEO HOBBY EXPERT School is the publisher of this educational project. Lesson summaries are based on the linked blog library; AI-assisted drafting and site improvements can help organize the material. These summaries are educational, not evidence of professional credentials, independent rankings, or personal case-study results.</p><p>Use primary documentation to check changing guidance and verify facts before applying advice. Estimated reading times and progress marks are study aids, not a certificate or examination result.</p></article>
+          <article><h3>Primary reference material</h3><p>Read current official search guidance alongside the older source articles.</p><ul><li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">Google SEO Starter Guide</a> for foundational checks.</li><li><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable">Google guidance on crawlable links</a> for internal linking.</li><li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">People-first content guidance</a> and <a href="https://developers.google.com/search/docs/essentials/spam-policies">spam policies</a> for editorial safeguards.</li></ul></article>
+          <article><h3>Try the method on related projects</h3><p>Choose one public page, examine its main heading and visible links, and compare what you find with the lesson. These related projects are examples for practice, not independent endorsements or proof of SEO performance.</p><ul><li><a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/">Video Camera Holiday</a> — examine topic structure and travel-content links.</li><li><a href="https://dawidmillenium-design.github.io/coworking/">Coworking city guides</a> — look at location-specific information and navigable city pages.</li><li><a href="https://dawidmillenium-design.github.io/matcha-maya-blog/">Matcha Maya Blog</a> — review how related content is organized.</li></ul></article>
+          <article><h3>Your learning checklist</h3><ol><li>Define the audience question and page purpose.</li><li>Check the visible title, heading, links and factual sources.</li><li>Check that the preferred URL and sitemap agree, without treating a sitemap as an indexing guarantee.</li><li>Record what you changed and which outcome you plan to measure.</li></ol><p>Your completion marks are stored on this browser when local storage is available; no account is required for these marks.</p></article>
+        </div>
+      </div>
     </section>
 
     <section class="section bottom-cta" id="join"><div class="shell"><div class="enrol-card"><div><div class="eyebrow" style="color:#a5ffd2">Ready to begin?</div><h2>Put your SEO learning plan into action.</h2><p>Continue with the SEO HOBBY EXPERT course whenever you are ready.</p></div><a class="primary enrol-button" href="https://seohobby.myteachify.com/" target="_blank" rel="noopener">Start learning <span aria-hidden="true">→</span></a></div></div>
@@ -170,7 +280,7 @@
 
   <footer><div class="shell foot"><span>SEO HOBBY EXPERT School · Learning app prototype</span><span>Principles: <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">people-first content</a> · <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a></span></div></footer>
 
-  <dialog id="lessonDialog"><div class="dialog-inner"><button class="dialog-close" id="closeDialog" aria-label="Close lesson">×</button><div class="dialog-kicker" id="dialogKicker"></div><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><ul class="lesson-list" id="dialogList"></ul><a class="source-link" id="sourceLink" target="_blank" rel="noopener">Open source article ↗</a></div></dialog>
+  <dialog id="lessonDialog" aria-labelledby="dialogTitle" aria-describedby="dialogDescription"><div class="dialog-inner"><button class="dialog-close" id="closeDialog" aria-label="Close lesson">×</button><div class="dialog-kicker" id="dialogKicker"></div><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><ul class="lesson-list" id="dialogList"></ul><a class="source-link" id="sourceLink" target="_blank" rel="noopener">Open source article ↗</a></div></dialog>
 
   <script>
     const lessons = [
@@ -189,17 +299,55 @@
       {id:13, cat:'trust', module:'Trust + safety', title:'Choose an SEO agency well', time:'9 min', description:'Use questions and transparent expectations when considering outside SEO support.', takeaways:['Ask for scope and reporting','Reject ranking guarantees','Retain ownership of key accounts'], source:'https://letstalkseoexpert.blogspot.com/2024/03/choosing-right-seo-agency-key-questions.html'},
       {id:14, cat:'trust', module:'Trust + safety', title:'Build an SEO team', time:'12 min', description:'Clarify roles across content, technical work, measurement, and stakeholder communication.', takeaways:['Assign accountable owners','Create a simple review cadence','Document decisions and learnings'], source:'https://letstalkseoexpert.blogspot.com/2023/05/the-guide-to-building-seo-team-for.html'}
     ];
-    const state = { filter:'all', query:'', done: new Set(JSON.parse(localStorage.getItem('seoSchoolDone') || '[]')) };
-    const grid = document.getElementById('modules'); const count = document.getElementById('count'); const dialog = document.getElementById('lessonDialog');
-    function save(){ localStorage.setItem('seoSchoolDone', JSON.stringify([...state.done])); updateProgress(); }
-    function updateProgress(){ const n=state.done.size; document.getElementById('heroDone').textContent=n; document.getElementById('heroMeter').style.width=`${(n/lessons.length)*100}%`; }
-    function render(){ const q=state.query.toLowerCase(); const list=lessons.filter(l=>(state.filter==='all'||l.cat===state.filter)&&(`${l.title} ${l.description} ${l.module}`).toLowerCase().includes(q)); count.textContent=`${list.length} lesson${list.length===1?'':'s'} shown`;
-      grid.innerHTML=list.map(l=>`<article class="module-card"><div class="module-top"><div class="module-kicker"><span>${l.module}</span><span class="pill">${l.time}</span></div><h3>${l.title}</h3></div><div class="module-body"><p>${l.description}</p><div class="module-actions"><button class="outline" data-open="${l.id}">View lesson</button><button class="complete ${state.done.has(l.id)?'done':''}" data-done="${l.id}">${state.done.has(l.id)?'✓ Complete':'Mark complete'}</button></div></div></article>`).join('') || '<p>No lessons match that search yet.</p>'; }
-    document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{ state.filter=btn.dataset.filter; document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b===btn)); render(); }));
+    const validIds = new Set(lessons.map(l => l.id));
+    let stored = [];
+    try { const value = JSON.parse(localStorage.getItem('seoSchoolDone') || '[]'); if (Array.isArray(value)) stored = value; } catch (_) {}
+    const state = { filter:'all', query:'', done:new Set(stored.filter(id=>validIds.has(id))) };
+    const grid = document.getElementById('modules');
+    const count = document.getElementById('count');
+    const dialog = document.getElementById('lessonDialog');
+    const cards = [...grid.querySelectorAll('[data-lesson]')];
+    const filterButtons = [...document.querySelectorAll('[data-filter]')];
+    function save(){ try { localStorage.setItem('seoSchoolDone', JSON.stringify([...state.done])); } catch (_) {} updateProgress(); }
+    function updateProgress(){ const n=state.done.size; document.getElementById('heroDone').textContent=n; document.getElementById('heroMeter').style.width=`${(n/lessons.length)*100}%`; document.getElementById('progressMeter').setAttribute('aria-valuenow',n); }
+    function render(){
+      const q=state.query.toLowerCase().trim(); let visible=0;
+      cards.forEach(card=>{
+        const l=lessons.find(item=>item.id===Number(card.dataset.lesson));
+        const show=(state.filter==='all'||l.cat===state.filter)&&(`${l.title} ${l.description} ${l.module}`).toLowerCase().includes(q);
+        card.hidden=!show; if(show) visible++;
+        const btn=card.querySelector('[data-done]'); const done=state.done.has(l.id);
+        btn.classList.toggle('done',done); btn.textContent=done?'✓ Complete':'Mark complete';
+        btn.setAttribute('aria-pressed',String(done)); btn.setAttribute('aria-label',`${done?'Completed':'Mark complete'}: ${l.title}`);
+      });
+      count.textContent=`${visible} lesson${visible===1?'':'s'} shown`;
+      document.getElementById('no-results').hidden=visible!==0;
+    }
+    filterButtons.forEach(btn=>btn.addEventListener('click',()=>{
+      state.filter=btn.dataset.filter;
+      filterButtons.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});
+      render();
+    }));
     document.getElementById('search').addEventListener('input',e=>{state.query=e.target.value;render();});
-    grid.addEventListener('click',e=>{const id=Number(e.target.dataset.open||e.target.dataset.done); if(!id)return; const l=lessons.find(x=>x.id===id); if(e.target.dataset.done){state.done.has(id)?state.done.delete(id):state.done.add(id);save();render();return;} document.getElementById('dialogKicker').textContent=`${l.module} · ${l.time}`;document.getElementById('dialogTitle').textContent=l.title;document.getElementById('dialogDescription').textContent=l.description;document.getElementById('dialogList').innerHTML=l.takeaways.map(t=>`<li>✓ ${t}</li>`).join('');document.getElementById('sourceLink').href=l.source;dialog.showModal();});
+    let trigger=null;
+    grid.addEventListener('click',e=>{
+      const btn=e.target.closest('button[data-open],button[data-done]'); if(!btn) return;
+      const id=Number(btn.dataset.open||btn.dataset.done); const l=lessons.find(x=>x.id===id); if(!l) return;
+      if(btn.dataset.done){state.done.has(id)?state.done.delete(id):state.done.add(id);save();render();return;}
+      document.getElementById('dialogKicker').textContent=`${l.module} · ${l.time}`;
+      document.getElementById('dialogTitle').textContent=l.title;
+      document.getElementById('dialogDescription').textContent=l.description;
+      document.getElementById('dialogList').replaceChildren(...l.takeaways.map(t=>{const li=document.createElement('li');li.textContent='✓ '+t;return li;}));
+      document.getElementById('sourceLink').href=l.source;
+      trigger=btn; dialog.showModal();
+    });
     document.getElementById('closeDialog').addEventListener('click',()=>dialog.close());
-    document.getElementById('mode').addEventListener('click',()=>{document.body.classList.toggle('dark');document.getElementById('mode').textContent=document.body.classList.contains('dark')?'☾':'☼';});
+    dialog.addEventListener('close',()=>{ if(trigger) trigger.focus(); });
+    document.getElementById('mode').addEventListener('click',()=>{
+      const active=document.body.classList.toggle('dark'); const btn=document.getElementById('mode');
+      btn.textContent=active?'☾':'☼';btn.setAttribute('aria-pressed',String(active));
+    });
+    document.body.classList.add('enhanced');
     updateProgress(); render();
   </script>
 </body>
